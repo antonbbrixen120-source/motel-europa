@@ -6,7 +6,7 @@ export default function Home() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
           <a href="#" className="flex items-center gap-3">
             <img
-              src="/logo.png"
+              src="/1logo.png"
               alt="Motel Europa logo"
               className="h-11 w-11 object-contain"
             />
